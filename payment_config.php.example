@@ -1,0 +1,11 @@
+<?php
+// payment_config.php
+// Put your Stripe keys here. Use test keys for development.
+// Example:
+// $stripeSecretKey = 'sk_test_xxx';
+// $stripePublishableKey = 'pk_test_xxx';
+
+$stripeSecretKey = 'your_stripe_secret_key_here';
+$stripePublishableKey = 'your_stripe_publishable_key_here';
+
+
